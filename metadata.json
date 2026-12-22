@@ -1,0 +1,6 @@
+{
+  "name": "EnterpriseBench Multi-Agent Research Chat",
+  "description": "Full-screen multi-agent AI research chatbox for designing benchmarks, evaluation scripts, and scientific papers on low-resource local LLMs for offline enterprise software development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
